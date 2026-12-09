@@ -1,20 +1,20 @@
 {
-  "name": "codemate_ai",
-  "package": "codemate_ai",
-  "version": "1.0.0",
-  "title": "مكتبة codemate_ai — مكتبة codemate_ai للغة APL للغة APL",
-  "description": "مكتبة codemate_ai للغة APL. كلمات عربية للغة APL تلف حزمة codemate_ai.",
-  "entry": "codemate_ai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "codemate_ai"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "codemate_ai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-codemate_ai"
+ "name": "codemate_ai",
+ "package": "codemate_ai",
+ "version": "1.0.0",
+ "title": "مكتبة codemate_ai للغة APL",
+ "description": "مكتبة codemate_ai للغة APL. كلمات عربية للغة APL تلف حزمة codemate_ai.",
+ "entry": "codemate_ai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "codemate_ai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "codemate_ai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-codemate_ai"
 }
