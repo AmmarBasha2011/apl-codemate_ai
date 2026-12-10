@@ -3,7 +3,7 @@
  "package": "codemate_ai",
  "version": "1.0.0",
  "title": "مكتبة codemate_ai للغة APL",
- "description": "مكتبة codemate_ai للغة APL. كلمات عربية للغة APL تلف حزمة codemate_ai.",
+ "description": "مساعد برمجي متعدد النماذج بأسماء عربية: نداء Anthropic وGemini عبر مزوّد موحّد.",
  "entry": "codemate_ai_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
